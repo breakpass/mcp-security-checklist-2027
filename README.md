@@ -8,6 +8,8 @@ It follows the [2026-07-28 version of the MCP specification](https://modelcontex
 
 Only run these tests on systems you own or have written permission to test.
 
+To check your tool list first, paste it into the [free MCP tool checker](https://breakpass.dev/#free-check). It runs in your browser and shows which tools can delete, send, run code or pay with no confirmation step.
+
 ## If you only have an hour
 
 Start with these five. They need little setup, and a failure in any of them is serious.
@@ -348,6 +350,15 @@ Checks 19 and 20 don't fit neatly under one OWASP item. The mapping is ours.
 ## What this list can't do
 
 Passing all 25 checks doesn't prove a system is safe. New attacks appear often, prompt injection has no complete fix today, and your own business rules need tests that no general list can include. Test again after each fix and whenever you add a tool.
+
+## Citing the report
+
+Check 20 uses numbers from our December 2026 report on public MCP servers. To cite it:
+
+```text
+Breakpass. "What 33,724 public MCP servers let an agent do." 21 December 2026.
+https://breakpass.dev/reports/mcp-tool-definitions-2026-12/
+```
 
 ## Contributing
 
